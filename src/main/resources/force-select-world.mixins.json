@@ -5,7 +5,7 @@
 	"mixins": [
 	],
 	"client": [
-		"WorldListWidgetMixin"
+		"WorldSelectionListMixin"
 	],
 	"injectors": {
 		"defaultRequire": 0
