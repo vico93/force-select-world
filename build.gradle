@@ -36,7 +36,7 @@ dependencies {
 }
 
 processResources {
-	def metadata = [version: project.version, minecraft_version: project.minecraft_version, loader_version: project.loader_version]
+	def metadata = [version: project.version, minecraft_dependency: project.minecraft_dependency, loader_version: project.loader_version]
 	inputs.properties(metadata)
 
 	filesMatching("fabric.mod.json") {
@@ -55,6 +55,7 @@ java {
 
 jar {
 	def modName = project.base.archivesName.get()
+	archiveVersion = "${project.version}+${project.minecraft_display_version}"
 	from("LICENSE") {
 		rename { "${it}_${modName}" }
 	}
